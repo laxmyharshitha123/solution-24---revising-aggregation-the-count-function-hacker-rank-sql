@@ -1,0 +1,1 @@
+# solution-24---revising-aggregation-the-count-function-hacker-rank-sql
